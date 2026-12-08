@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DoorDash · Case Study</title>
+<meta name="description" content="Kiyomi Creative: experiential design. Campus activations, pop-ups and brand moments people line up for.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,500;1,700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:inherit;text-decoration:none}a:hover{opacity:.7}
+.lbl{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.wrap{max-width:1360px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+.ph{position:relative;display:flex;align-items:flex-end;padding:16px;box-sizing:border-box;color:#141414;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.navbtn{width:44px;height:44px;border-radius:50%;border:0;background:#FFFFFF;color:#141414;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.navbtn:hover{background:#E36888;color:#141414}
+.tab{min-height:44px;padding:0 22px;border-radius:999px;font:600 15px Inter,system-ui,sans-serif;cursor:pointer}
+.ph{border-radius:12px}
+.grad-text{background:linear-gradient(100deg,#6698CC 0%,#B4B534 28%,#F2D88F 48%,#F08C21 70%,#E36888 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-right:.08em}
+.hero4{display:grid;gap:12px;grid-template-columns:5fr 4fr 3fr;grid-template-areas:"a b d" "a c d"}
+.hero4>div:first-child{aspect-ratio:4/5}
+@media (max-width:760px){.hero4{grid-template-columns:1fr 1fr;grid-template-areas:"a a" "b c" "d d"}.hero4>div{min-height:200px}}
+.zoom{position:absolute;inset:0;border:0;padding:0;background:transparent;cursor:zoom-in}
+.glass-d{background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.22)}
+.pfit{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));grid-template-areas:"a a b c" "a a d e"}
+@media (max-width:760px){.pfit{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:200px;grid-template-areas:"a a" "b c" "d e"}}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:760px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.topnav{display:flex;justify-content:center;gap:4px}
+.topnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-size:15px;font-weight:600;letter-spacing:-0.01em}
+.topnav a:hover{opacity:1;background:#F5F4F2}
+@media (max-width:640px){.topnav a{padding:0 10px;font-size:14px}}
+.navdd{position:relative}
+.navdd>a{gap:6px}
+.navdd>a svg{transition:transform .2s}
+.navdd:hover>a svg,.navdd:focus-within>a svg{transform:rotate(180deg)}
+.ddmenu{position:absolute;top:100%;left:50%;z-index:40;padding-top:8px;transform:translate(-50%,6px);opacity:0;visibility:hidden;transition:opacity .2s ease,transform .2s ease,visibility .2s}
+.navdd:hover .ddmenu,.navdd:focus-within .ddmenu{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.ddpanel{min-width:260px;padding:8px;border-radius:18px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4);border:1px solid rgba(20,20,20,.08);box-shadow:0 20px 50px rgba(20,20,20,.14)}
+.topnav .ddpanel a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:42px;padding:0 14px;border-radius:12px;font-size:15px;font-weight:600;white-space:nowrap}
+.ddtag{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#E36888}
+.footfig{position:relative;width:76px;height:76px;flex:none}
+.footgrid{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px 32px;padding-top:24px;padding-bottom:24px}
+@media (max-width:760px){.footgrid{grid-template-columns:1fr;justify-items:center;text-align:center}.footgrid>*{justify-self:center!important}.footgrid .footfig{order:-1}}
+.footfig img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.ctabtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 22px;border-radius:999px;background:#FFFFFF;color:#141414;font-weight:700;font-size:15px;box-shadow:0 6px 20px rgba(0,0,0,.12)}
+.ctabtn:hover{opacity:1;transform:translateY(-1px)}
+.charbox{position:relative;width:92px;height:92px;justify-self:end}
+.charbox img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.wink{opacity:0;animation:wink 30s linear -26s infinite}
+@keyframes wink{0%,98.5%{opacity:0}98.6%,99.6%{opacity:1}99.7%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.wink{animation:none}}
+.glass{background:rgba(255,255,255,.3);-webkit-backdrop-filter:blur(22px) saturate(1.4);backdrop-filter:blur(22px) saturate(1.4);border:1px solid rgba(255,255,255,.65);box-shadow:0 8px 32px rgba(20,20,20,.08)}
+.cshero{position:relative;height:clamp(380px,44vw,640px);overflow:hidden;border-radius:0;display:flex;align-items:center;justify-content:center}
+.cshero>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cshero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,20,20,.18),rgba(20,20,20,.38));pointer-events:none}
+.cshero .mark{position:relative;z-index:1;pointer-events:none;max-width:60%;width:auto;object-fit:contain;filter:drop-shadow(0 4px 24px rgba(0,0,0,.35))}
+.csinfo{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:40px 80px}
+@media (max-width:760px){.csinfo{grid-template-columns:1fr}}
+.csmeta dt{font-size:13px;font-weight:700;letter-spacing:.02em;margin:0}
+.csmeta dd{margin:2px 0 18px;font-size:15px;line-height:1.45;color:#3A3A3A}
+.cspair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cspair>.ph{aspect-ratio:4/5}
+.csgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.csgrid>.ph{aspect-ratio:1}
+.csfiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.csfiles>div{aspect-ratio:3/4;border-radius:12px;border:1.5px dashed #CFCBC4;background:#F7F6F4;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;box-sizing:border-box;font-size:13px;font-weight:600;color:#6B6862}
+@media (max-width:760px){.cspair,.csgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.csfiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.booklet-wrap{display:flex;flex-direction:column;align-items:center;gap:14px;padding:8px 0 4px}
+.booklet{position:relative;width:340px;max-width:70vw;aspect-ratio:4/5;perspective:1600px;border-radius:4px 10px 10px 4px;box-shadow:0 18px 40px rgba(20,20,20,.18),0 4px 10px rgba(20,20,20,.10)}
+.booklet::after{content:"";position:absolute;top:0;bottom:0;left:0;width:18px;z-index:5;pointer-events:none;border-radius:4px 0 0 4px;background:linear-gradient(90deg,rgba(0,0,0,.22),rgba(0,0,0,0))}
+.booklet .leaf{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:4px 10px 10px 4px;transform-origin:0 50%;backface-visibility:hidden;opacity:0;animation:leaf 12s linear infinite}
+.booklet .leaf:nth-child(1){opacity:1;z-index:3}
+.booklet .leaf:nth-child(2){animation-delay:-9s}
+.booklet .leaf:nth-child(3){animation-delay:-6s}
+.booklet .leaf:nth-child(4){animation-delay:-3s}
+@keyframes leaf{0%{opacity:1;z-index:3;transform:rotateY(0deg)}20%{opacity:1;z-index:3;transform:rotateY(0deg);filter:brightness(1)}25%{opacity:1;z-index:3;transform:rotateY(-90deg);filter:brightness(.8)}25.01%{opacity:0;z-index:1;transform:rotateY(0deg);filter:none}94.99%{opacity:0;z-index:1}95%{opacity:1;z-index:2}100%{opacity:1;z-index:2;transform:rotateY(0deg)}}
+.booklet-cap{margin:0;font-size:13px;color:#6B6862;letter-spacing:.02em}
+@media (prefers-reduced-motion:reduce){.booklet .leaf{animation:none}}
+.nextcs{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:40px 0;border-top:1px solid #ECEAE6}
+.nextcs a.big{font-size:clamp(32px,4vw,56px);font-weight:700;letter-spacing:-0.04em;line-height:1}
+.backlink{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;font-size:15px;font-weight:600;background:rgba(255,255,255,.6)}
+</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-tpl">
+
+<div style="font-family: Inter, system-ui, sans-serif; color: #141414; background: #FFFFFF">
+<!-- TOP -->
+<div style="background: linear-gradient(180deg, rgba(255,255,255,0) 0px, rgba(255,255,255,.55) 45%, #FFFFFF 100%) no-repeat, linear-gradient(100deg, #6698CC 0%, #B4B534 30%, #F2D88F 52%, #F08C21 74%, #E36888 100%) 0 0 / 100% 100% no-repeat">
+
+<!-- NAV -->
+<header class="wrap" style="position: relative; z-index: 30; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding-top: 28px; padding-bottom: 16px">
+<a href="index.html" aria-label="Kiyomi Creative home" style="justify-self: start"><img src="assets/7fc9d9c72ecf43d0d675c8f58dedefba.webp" alt="Kiyomi Creative" style="height: 72px; width: auto; display: block"></a>
+<nav class="topnav" aria-label="Page sections"><div class="navdd"><a href="index.html#work" aria-haspopup="true">Experiential Design<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="ddmenu"><div class="ddpanel">
+<a href="neutrogena.html">Neutrogena<span class="ddtag">Featured</span></a><a href="secret.html">Secret Deodorant</a><a href="innisfree.html">Innisfree</a><a href="disney.html">Disney+</a><a href="wingstop.html">Wingstop</a><a href="betsey.html">Betsey Johnson</a><a href="trolli.html">Trolli Gummi Pop</a><a href="mcm.html">MCM</a><a href="doordash.html">DoorDash</a>
+</div></div></div></nav>
+<div class="charbox" aria-hidden="true"><img src="assets/72a58e7d3151ed88119f824d78da011f.png" alt=""><img class="wink" src="assets/fa04e562fe5bd6f025854d3db625f670.png" alt=""></div>
+</header>
+</div>
+<main>
+<section class="cshero" aria-label="DoorDash activation">
+<img class="bg" src="assets/ad86d801ae7a3968f5117caf24b28c55.jpg" alt="DoorDash appreciation room with balloon columns" style="object-position: 50% 50%">
+<img class="mark" src="assets/d43523a91bf56573ad9608eb63a9af85.png" alt="DoorDash" style="height: 60px; filter: brightness(0) invert(1) drop-shadow(0 4px 24px rgba(0,0,0,.35))">
+<button type="button" class="zoom" aria-label="View DoorDash photo larger" onClick="{{zoom}}" style="z-index: 0"></button>
+</section>
+<section class="wrap" style="padding-top: 64px; padding-bottom: 56px">
+<p class="lbl" style="margin: 0 0 14px; color: #6B6862">Experiential Design · Case Study</p>
+<h1 style="margin: 0 0 48px; font-size: clamp(44px,6vw,88px); line-height: .95; letter-spacing: -0.045em; font-weight: 700">DoorDash<span style="color: #E36888">.</span></h1>
+<div class="csinfo">
+<dl class="csmeta" style="margin: 0"><dt>Location</dt><dd>Toronto &amp; Montreal</dd><dt>Format</dt><dd>Dasher appreciation events · 2025</dd><dt>Focus</dt><dd>[Goal, e.g. Dasher turnout and retention]</dd><dt>My Role</dt><dd>Stamp passport, bilingual signage, Plinko board, ice cream cart</dd></dl>
+<p style="margin: 0; font-size: clamp(18px,1.6vw,22px); line-height: 1.5; letter-spacing: -0.01em; color: #141414; max-width: 760px">Thank-you days for Dashers in Toronto and Montreal. I designed an event that felt like a reward from the moment Dashers checked in: a stamp passport that guided them through every station, bilingual signage, a DoorDash Plinko board and a striped ice cream cart. [Add a result or turnout number here.]</p>
+</div>
+</section>
+<section class="wrap" aria-label="Design files" style="padding-bottom: 16px">
+<p class="lbl" style="margin: 0 0 16px; color: #6B6862">The designs</p>
+<div class="booklet-wrap"><div class="booklet" role="img" aria-label="Dasher Passport booklet flipping through its four pages"><img class="leaf" src="assets/3ff4c58d6edb91af62182d5f8337ecbd.jpg" alt="Dasher Passport cover, Calgary, October 30, 2025"><img class="leaf" src="assets/29ef02059c8cff7f64ee9d34120cad2a.jpg" alt="Welcome to Dasher Appreciation Day instructions page"><img class="leaf" src="assets/efd4231a143866a9a804ac63ff3f6888.jpg" alt="Collect event stamps page with six stamp circles"><img class="leaf" src="assets/8afe737fca40b40fa0d819aa2f69f311.png" alt="Scan to learn more about DashRoots QR code page"></div><p class="booklet-cap">Dasher Passport · 4 pages</p></div>
+</section>
+<section class="wrap" aria-label="Photos" style="padding-top: 40px; padding-bottom: 72px">
+<p class="lbl" style="margin: 0; color: #6B6862">In real life</p>
+<div class="cspair" style="margin-top: 16px"><div class="ph" style="background: #EFEEEC"><img src="assets/e401b2c5246a9feb3499c9d4f26b6a9d.jpg" alt="Dasher picking up ice cream at the striped DoorDash cart" style="object-position: 50% 55%"><button type="button" class="zoom" aria-label="View photo larger" onClick="{{zoom}}"></button></div><div class="ph" style="background: #EFEEEC"><img src="assets/bfd16293c2b9a6c7538bd76a686b60b5.jpg" alt="Dasher smiling with ice cream beside the sailboat menu" style="object-position: 50% 35%"><button type="button" class="zoom" aria-label="View photo larger" onClick="{{zoom}}"></button></div></div>
+<div class="csgrid" style="margin-top: 16px"><div class="ph" style="background: #EFEEEC"><img src="assets/5de59fb7b9fe0f53f53ccc10f0e41bd8.jpg" alt="Stamping a Dasher appreciation passport at check-in" style="object-position: 50% 50%"><button type="button" class="zoom" aria-label="View photo larger" onClick="{{zoom}}"></button></div><div class="ph" style="background: #EFEEEC"><img src="assets/b6a436964571dd0927677e18c9174a65.jpg" alt="Dasher playing the Plinko board" style="object-position: 50% 50%"><button type="button" class="zoom" aria-label="View photo larger" onClick="{{zoom}}"></button></div><div class="ph" style="background: #EFEEEC"><img src="assets/1ae6e934915c171b733a0896e003399c.jpg" alt="Bilingual wayfinding sign outside the event" style="object-position: 50% 70%"><button type="button" class="zoom" aria-label="View photo larger" onClick="{{zoom}}"></button></div><div class="ph" style="background: #EFEEEC"><img src="assets/37d536ecad92c44677e46ce384b10fe9.jpg" alt="Check-in team at the DoorDash table with passports" style="object-position: 55% 50%"><button type="button" class="zoom" aria-label="View photo larger" onClick="{{zoom}}"></button></div></div>
+
+</section>
+<nav class="wrap" aria-label="More case studies">
+<div class="nextcs">
+<a class="backlink" href="index.html#work" style="background: #F5F4F2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>All work</a>
+<div style="text-align: right"><p class="lbl" style="margin: 0 0 10px; color: #6B6862">Next case study</p><a class="big" href="neutrogena.html">Neutrogena<span style="color: #E36888">.</span></a></div>
+</div>
+</nav>
+</main>
+<!-- ===== FOOTER ===== -->
+<footer id="contact" style="background: linear-gradient(100deg, #6698CC 0%, #B4B534 30%, #F2D88F 52%, #F08C21 74%, #E36888 100%); color: #FFFFFF">
+<div class="wrap footgrid">
+<div style="text-shadow: 0 1px 10px rgba(0,0,0,.22); justify-self: start">
+<p style="margin: 0; font-size: clamp(18px,1.6vw,22px); line-height: 1.2; letter-spacing: -0.02em; font-weight: 700">Have something people should line up for?</p>
+<a href="mailto:zoekiyomi@gmail.com" style="display: inline-flex; align-items: center; min-height: 32px; font-size: 16px; font-weight: 500">zoekiyomi@gmail.com</a>
+</div>
+<div class="footfig" aria-hidden="true"><img src="assets/72a58e7d3151ed88119f824d78da011f.png" alt=""><img class="wink" src="assets/fa04e562fe5bd6f025854d3db625f670.png" alt=""></div>
+<a class="ctabtn" style="justify-self: end" href="mailto:zoekiyomi@gmail.com?subject=Let%E2%80%99s%20build%20an%20activation">Let’s work together<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</footer>
+<!-- ===== PHOTO VIEWER ===== -->
+<sc-if value="{{lbOpen}}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="Photo viewer" style="position: fixed; inset: 0; z-index: 50; background: rgba(20,20,20,.9); display: flex; align-items: center; justify-content: center; padding: 72px 4vw 4vw; box-sizing: border-box">
+<button type="button" aria-label="Close photo viewer" onClick="{{closeLb}}" style="position: absolute; inset: 0; border: 0; background: transparent; cursor: zoom-out"></button>
+<img src="{{lbSrc}}" alt="{{lbAlt}}" style="position: relative; max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px; pointer-events: none">
+<button type="button" class="navbtn" aria-label="Close photo viewer" onClick="{{closeLb}}" style="position: absolute; top: 16px; right: 16px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+</sc-if>
+
+</div>
+</template>
+<script src="dc.js"></script>
+<script>
+class Component extends DCLogic {
+  renderVals() {
+    const lb = this.state && this.state.lb;
+    return {
+      zoom: (e) => { const box = e && e.currentTarget && e.currentTarget.parentNode; const img = box && (box.querySelector('img.bg') || box.querySelector('img')); if (img) this.setState({ lb: { src: img.currentSrc || img.getAttribute('src'), alt: img.getAttribute('alt') || '' } }); },
+      lbOpen: !!lb, lbSrc: lb ? lb.src : '', lbAlt: lb ? lb.alt : '',
+      closeLb: () => this.setState({ lb: null })
+    };
+  }
+}
+DC.mount(Component);
+</script>
+</body>
+</html>

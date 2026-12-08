@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiyomi Creative · Portfolio</title>
+<meta name="description" content="Kiyomi Creative: experiential design. Campus activations, pop-ups and brand moments people line up for.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,500;1,700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:inherit;text-decoration:none}a:hover{opacity:.7}
+.lbl{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.wrap{max-width:1360px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+.ph{position:relative;display:flex;align-items:flex-end;padding:16px;box-sizing:border-box;color:#141414;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.navbtn{width:44px;height:44px;border-radius:50%;border:0;background:#FFFFFF;color:#141414;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.navbtn:hover{background:#E36888;color:#141414}
+.tab{min-height:44px;padding:0 22px;border-radius:999px;font:600 15px Inter,system-ui,sans-serif;cursor:pointer}
+.ph{border-radius:12px}
+.grad-text{background:linear-gradient(100deg,#6698CC 0%,#B4B534 28%,#F2D88F 48%,#F08C21 70%,#E36888 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-right:.08em}
+.hero4{display:grid;gap:12px;grid-template-columns:5fr 4fr 3fr;grid-template-areas:"a b d" "a c d"}
+.hero4>div:first-child{aspect-ratio:4/5}
+@media (max-width:760px){.hero4{grid-template-columns:1fr 1fr;grid-template-areas:"a a" "b c" "d d"}.hero4>div{min-height:200px}}
+.zoom{position:absolute;inset:0;border:0;padding:0;background:transparent;cursor:zoom-in}
+.glass-d{background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.22)}
+.pfit{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));grid-template-areas:"a a b c" "a a d e"}
+@media (max-width:760px){.pfit{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:200px;grid-template-areas:"a a" "b c" "d e"}}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:760px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.topnav{display:flex;justify-content:center;gap:4px}
+.topnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-size:15px;font-weight:600;letter-spacing:-0.01em}
+.topnav a:hover{opacity:1;background:#F5F4F2}
+@media (max-width:640px){.topnav a{padding:0 10px;font-size:14px}}
+.navdd{position:relative}
+.navdd>a{gap:6px}
+.navdd>a svg{transition:transform .2s}
+.navdd:hover>a svg,.navdd:focus-within>a svg{transform:rotate(180deg)}
+.ddmenu{position:absolute;top:100%;left:50%;z-index:40;padding-top:8px;transform:translate(-50%,6px);opacity:0;visibility:hidden;transition:opacity .2s ease,transform .2s ease,visibility .2s}
+.navdd:hover .ddmenu,.navdd:focus-within .ddmenu{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.ddpanel{min-width:260px;padding:8px;border-radius:18px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4);border:1px solid rgba(20,20,20,.08);box-shadow:0 20px 50px rgba(20,20,20,.14)}
+.topnav .ddpanel a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:42px;padding:0 14px;border-radius:12px;font-size:15px;font-weight:600;white-space:nowrap}
+.ddtag{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#E36888}
+.footfig{position:relative;width:76px;height:76px;flex:none}
+.footgrid{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px 32px;padding-top:24px;padding-bottom:24px}
+@media (max-width:760px){.footgrid{grid-template-columns:1fr;justify-items:center;text-align:center}.footgrid>*{justify-self:center!important}.footgrid .footfig{order:-1}}
+.footfig img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.ctabtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 22px;border-radius:999px;background:#FFFFFF;color:#141414;font-weight:700;font-size:15px;box-shadow:0 6px 20px rgba(0,0,0,.12)}
+.ctabtn:hover{opacity:1;transform:translateY(-1px)}
+.cslink{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;min-height:44px;margin-top:14px;padding:0 20px;border-radius:999px;border:1.5px solid #141414;font-size:15px;font-weight:600;color:#141414}
+.cslink:hover{opacity:1;background:#E36888;border-color:#E36888;color:#FFFFFF}
+.cslink svg{transition:transform .2s}.cslink:hover svg{transform:translateX(3px)}
+.charbox{position:relative;width:92px;height:92px;justify-self:end}
+.charbox img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.wink{opacity:0;animation:wink 30s linear -26s infinite}
+@keyframes wink{0%,98.5%{opacity:0}98.6%,99.6%{opacity:1}99.7%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.wink{animation:none}}
+.glass{background:rgba(255,255,255,.3);-webkit-backdrop-filter:blur(22px) saturate(1.4);backdrop-filter:blur(22px) saturate(1.4);border:1px solid rgba(255,255,255,.65);box-shadow:0 8px 32px rgba(20,20,20,.08)}
+</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-tpl">
+
+<div style="background: #FFFFFF; color: #141414; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
+
+<!-- TOP -->
+<div style="background: linear-gradient(180deg, rgba(255,255,255,0) 0px, rgba(255,255,255,.55) 120px, #FFFFFF 340px) no-repeat, linear-gradient(100deg, #6698CC 0%, #B4B534 30%, #F2D88F 52%, #F08C21 74%, #E36888 100%) 0 0 / 100% 340px no-repeat">
+
+<!-- NAV -->
+<header class="wrap" style="position: relative; z-index: 30; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding-top: 28px; padding-bottom: 16px">
+<a href="#top" aria-label="Kiyomi Creative home" style="justify-self: start"><img src="assets/7fc9d9c72ecf43d0d675c8f58dedefba.webp" alt="Kiyomi Creative" style="height: 72px; width: auto; display: block"></a>
+<nav class="topnav" aria-label="Page sections"><div class="navdd"><a href="#cases" aria-haspopup="true">Experiential Design<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="ddmenu"><div class="ddpanel">
+<sc-for list="{{navItems}}" as="ni" hint-placeholder-count="10"><a href="{{ni.href}}">{{ni.label}}<sc-if value="{{ni.tag}}" hint-placeholder-val="{{ false }}"><span class="ddtag">{{ni.tag}}</span></sc-if></a></sc-for>
+</div></div></div></nav>
+<div class="charbox" aria-hidden="true"><img src="assets/72a58e7d3151ed88119f824d78da011f.png" alt=""><img class="wink" src="assets/fa04e562fe5bd6f025854d3db625f670.png" alt=""></div>
+</header>
+
+<!-- HERO -->
+<section id="top" class="wrap" style="position: relative; padding-top: clamp(48px,7vw,104px); padding-bottom: 56px">
+<p class="lbl" style="margin: 0 0 28px">Experiential Design</p>
+<h1 style="margin: 0; font-size: clamp(48px,8vw,128px); line-height: 0.95; letter-spacing: -0.045em; font-weight: 700; max-width: 1200px">Experiences people <em style="font-style: italic; color: #E36888">line up</em> for<span style="color: #E36888">.</span></h1>
+<p style="margin: 40px 0 0; font-size: clamp(17px,1.55vw,22px); line-height: 1.45; color: #141414; font-weight: 500">Lead experiential designer at Intern Queen Agency. Every activation below, concept to install, is <em style="font-style: italic; font-weight: 700">mine</em>.</p>
+
+
+</section>
+
+<!-- HERO MOSAIC -->
+<div class="wrap" style="padding-bottom: 120px">
+<div class="hero4">
+<sc-for list="{{heroes}}" as="h" hint-placeholder-count="4">
+<div class="ph" style="grid-area: {{h.area}}; background: #EFEEEC"><img src="{{h.src}}" alt="{{h.alt}}" style="object-position: {{h.pos}}"><button type="button" class="zoom" aria-label="{{h.label}}" onClick="{{h.open}}"></button><img src="{{h.logo}}" alt="{{h.brand}}" style="position: relative; inset: auto; width: auto; height: {{h.lh}}; max-width: 70%; object-fit: contain; filter: {{h.filter}}; border-radius: 3px; pointer-events: none"></div>
+</sc-for>
+</div>
+</div>
+
+</div>
+
+<!-- ===== BRAND MARQUEE ===== -->
+<section aria-label="Brands" style="background: linear-gradient(100deg, #6698CC 0%, #B4B534 30%, #F2D88F 52%, #F08C21 74%, #E36888 100%); color: #FFFFFF; text-shadow: 0 1px 12px rgba(0,0,0,.28); overflow: hidden; padding: 26px 0">
+<div ref="{{marqRef}}" style="display: flex; width: max-content; will-change: transform">
+<div style="display: flex; align-items: center; gap: 44px; padding-right: 44px; font-size: clamp(20px,2vw,28px); font-weight: 400; letter-spacing: -0.01em; white-space: nowrap">
+<sc-for list="{{brands}}" as="br" hint-placeholder-count="10">
+<sc-if value="{{br.logo}}" hint-placeholder-val="{{ false }}"><img src="{{br.logo}}" alt="{{br.alt}}" style="height: {{br.h}}; width: auto; display: block; filter: {{br.filter}}"></sc-if><sc-if value="{{br.noLogo}}" hint-placeholder-val="{{ true }}"><span>{{br.name}}</span></sc-if><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,.85)"></span>
+</sc-for>
+</div>
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 44px; padding-right: 44px; font-size: clamp(20px,2vw,28px); font-weight: 400; letter-spacing: -0.01em; white-space: nowrap">
+<sc-for list="{{brands}}" as="br" hint-placeholder-count="10">
+<sc-if value="{{br.logo}}" hint-placeholder-val="{{ false }}"><img src="{{br.logo}}" alt="{{br.alt}}" style="height: {{br.h}}; width: auto; display: block; filter: {{br.filter}}"></sc-if><sc-if value="{{br.noLogo}}" hint-placeholder-val="{{ true }}"><span>{{br.name}}</span></sc-if><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,.85)"></span>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- ===== FEATURED CASE STUDY ===== -->
+<section id="cases" style="background: {{c.bg}}; color: #FFFFFF; padding: 72px 0 40px">
+<div class="wrap">
+<p class="lbl" style="margin: 0 0 40px; color: rgba(255,255,255,.75)">Experiential Design · Featured Case Study</p>
+<!-- three slides stacked in one cell: the box keeps the size of the tallest -->
+<div style="display: grid">
+<!-- Slide 1: hero photo with logo + one-liner -->
+<div aria-hidden="{{hide0}}" style="grid-area: 1 / 1; position: relative; min-height: 560px; border-radius: 16px; overflow: hidden; display: flex; align-items: flex-end; padding: clamp(16px,3vw,40px); box-sizing: border-box; transition: opacity .7s ease; opacity: {{op0}}; visibility: {{vis0}}">
+<img src="assets/eeb24fd1d74cf069c9797a00af909018.jpg" alt="Neutrogena brand team with arms out in front of the Pack It. Wipe It. Patch It. Airstream" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 32%">
+<button type="button" class="zoom" aria-label="View photo larger" onClick="{{openTeam}}"></button>
+<div style="position: relative; max-width: 760px; padding: 28px 32px; border-radius: 16px; background: rgba(0,0,0,.38); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border: 1px solid rgba(255,255,255,.22)">
+<h2 style="margin: 0"><img src="assets/a923f4f4e5f9386b7576c3722ad2c9da.svg" alt="Neutrogena" style="display: block; width: min(100%, 300px); height: auto; filter: invert(1); border-radius: 4px"></h2>
+<p style="margin: 22px 0 0; font-size: clamp(24px,2.6vw,38px); line-height: 1.12; letter-spacing: -0.03em; font-weight: 700">{{c.ideaA}}<em style="font-style: italic">{{c.ideaEm}}</em>{{c.ideaB}}</p>
+</div>
+</div>
+<!-- Slide 2: photos -->
+<div class="pfit" aria-hidden="{{hide1}}" style="grid-area: 1 / 1; transition: opacity .7s ease; opacity: {{op1}}; visibility: {{vis1}}">
+<sc-for list="{{c.gallery}}" as="g" hint-placeholder-count="5">
+<div class="ph" style="grid-area: {{g.area}}; background: #1C1C1E"><img src="{{g.src}}" alt="{{g.alt}}" style="object-position: {{g.pos}}"><button type="button" class="zoom" aria-label="View photo larger" onClick="{{g.open}}"></button></div>
+</sc-for>
+</div>
+<!-- Slide 3: in depth + sizzle -->
+<div aria-hidden="{{hide2}}" style="grid-area: 1 / 1; display: flex; flex-wrap: wrap; align-items: center; gap: 56px; transition: opacity .7s ease; opacity: {{op2}}; visibility: {{vis2}}">
+<div style="flex: 999 1 520px; min-width: 0">
+<p class="lbl" style="margin: 0 0 16px; color: rgba(255,255,255,.7)">Lead designer · Concept through install</p>
+<h3 style="margin: 0; font-size: clamp(30px,3.2vw,48px); line-height: 1.08; letter-spacing: -0.03em; font-weight: 700">From first sketch to <em style="font-style: italic">three campuses</em>.</h3>
+<a class="cslink" href="neutrogena.html" style="margin-top: 20px; color: #FFFFFF; border-color: rgba(255,255,255,.5)">View full case study<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 40px; padding: 28px 0; border-top: 1px solid rgba(255,255,255,.2); border-bottom: 1px solid rgba(255,255,255,.2)">
+<sc-for list="{{c.stats}}" as="st" hint-placeholder-count="3">
+<div><p style="margin: 0; font-size: clamp(40px,4.6vw,68px); line-height: 1; letter-spacing: -0.04em; font-weight: 700; color: {{st.color}}">{{st.n}}</p><p class="lbl" style="margin: 10px 0 0; color: rgba(255,255,255,.8)">{{st.label}}</p></div>
+</sc-for>
+</div>
+<p class="lbl" style="margin: 32px 0 14px; color: rgba(255,255,255,.7)">What I designed</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+<sc-for list="{{c.made}}" as="mk" hint-placeholder-count="3">
+<figure style="margin: 0"><div class="ph" style="aspect-ratio: 1; background: #1C1C1E"><img src="{{mk.src}}" alt="{{mk.alt}}" style="object-position: {{mk.pos}}"><button type="button" class="zoom" aria-label="View photo larger" onClick="{{mk.open}}"></button></div><figcaption style="margin-top: 10px; font-size: 16px; font-weight: 600">{{mk.label}}</figcaption></figure>
+</sc-for>
+</div>
+</div>
+<div style="flex: 1 1 280px; display: flex; justify-content: center">
+<div style="position: relative; width: 300px; max-width: 100%; aspect-ratio: 9 / 19.5; border-radius: 52px; background: #1C1C1E; padding: 11px; box-sizing: border-box; box-shadow: 0 30px 80px rgba(227,104,136,.22), inset 0 0 0 2px #48484A">
+<div style="position: relative; width: 100%; height: 100%; border-radius: 42px; overflow: hidden; background: #000000">
+<sc-if value="{{showVideo}}" hint-placeholder-val="{{ false }}"><video src="assets/77a4097e1345efa1c29f3b301ad0c61b.mp4" poster="assets/348799742e4f163ab36bb6f6ff8f4b76.jpg" controls="{{ true }}" autoPlay="{{ true }}" playsInline="{{ true }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></video></sc-if>
+<sc-if value="{{showPoster}}" hint-placeholder-val="{{ true }}">
+<img src="assets/348799742e4f163ab36bb6f6ff8f4b76.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.5) 100%)"></div>
+<button type="button" onClick="{{play}}" aria-label="Play the Neutrogena sizzle video" style="position: absolute; inset: 0; border: 0; background: transparent; color: #FFFFFF; cursor: pointer; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 44px">
+<span style="width: 72px; height: 72px; border-radius: 50%; background: rgba(255,255,255,.28); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,.6); display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"></path></svg></span>
+</button>
+</sc-if>
+<div aria-hidden="true" style="position: absolute; top: 10px; left: 50%; transform: translateX(-50%); width: 96px; height: 28px; border-radius: 20px; background: #000000; z-index: 2"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- dots -->
+<div style="display: flex; justify-content: center; gap: 4px; margin-top: 28px">
+<sc-for list="{{dots}}" as="d" hint-placeholder-count="2">
+<button type="button" aria-label="{{d.label}}" aria-pressed="{{d.pressed}}" onClick="{{d.pick}}" style="width: 44px; height: 44px; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center"><span style="width: 10px; height: 10px; border-radius: 50%; background: {{d.color}}; transition: background .3s"></span></button>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- ===== MINI CASE STUDIES ===== -->
+<section id="work" class="wrap" style="padding-top: 120px; padding-bottom: 120px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 48px">
+<div>
+<p class="lbl" style="margin: 0 0 16px">Experiential Design</p>
+<h2 style="margin: 0; font-size: clamp(44px,5.6vw,80px); line-height: .95; letter-spacing: -0.04em; font-weight: 700">Even <em style="font-style: italic; color: #E36888">more</em> activations<span style="color: #E36888">.</span></h2>
+</div>
+<p class="lbl" style="margin: 0; color: #595959">All produced with Intern Queen Agency</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: 64px 24px">
+<sc-for list="{{minis}}" as="m" hint-placeholder-count="6">
+<article id="{{m.anchor}}" style="display: flex; flex-direction: column; scroll-margin-top: 24px">
+<div style="position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 12px; background: {{m.tint}}">
+<div style="display: flex; height: 100%; transition: transform .5s cubic-bezier(.2,.7,.2,1); transform: {{m.shift}}">
+<sc-for list="{{m.slides}}" as="s" hint-placeholder-count="6">
+<div class="ph" style="flex: 0 0 100%; height: 100%; border-radius: 0; background: {{s.bg}}"><sc-if value="{{s.src}}" hint-placeholder-val="{{ false }}"><img src="{{s.src}}" alt="{{s.alt}}" style="object-position: {{s.pos}}"><button type="button" class="zoom" aria-label="View photo larger" onClick="{{s.open}}"></button></sc-if><span class="lbl" style="position: relative">{{s.label}}</span></div>
+</sc-for>
+</div>
+<div style="position: absolute; right: 16px; bottom: 16px; display: flex; gap: 8px">
+<button type="button" class="navbtn" aria-label="{{m.prevLabel}}" onClick="{{m.prev}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<button type="button" class="navbtn" aria-label="{{m.nextLabel}}" onClick="{{m.next}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button>
+</div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 20px; min-height: 72px">
+<h3 style="margin: 0; font-size: 28px; line-height: 1.05; letter-spacing: -0.03em; font-weight: 700"><sc-if value="{{m.logo}}" hint-placeholder-val="{{ false }}"><img src="{{m.logo}}" alt="{{m.name}}" style="display: block; height: {{m.logoH}}; width: auto; max-width: 240px; object-fit: contain; object-position: left center"></sc-if><sc-if value="{{m.noLogo}}" hint-placeholder-val="{{ true }}">{{m.name}}</sc-if></h3>
+<p class="lbl" style="margin: 0; color: #595959; white-space: nowrap">{{m.meta}}</p>
+</div>
+<p style="margin: 10px 0 0; font-size: 17px; line-height: 1.45; color: #3A3A3A; max-width: 600px"><sc-for list="{{m.lineParts}}" as="lp" hint-placeholder-count="1"><sc-if value="{{lp.em}}" hint-placeholder-val="{{ false }}"><em style="font-style: italic; font-weight: 600; color: #141414">{{lp.t}}</em></sc-if><sc-if value="{{lp.plain}}" hint-placeholder-val="{{ true }}">{{lp.t}}</sc-if></sc-for></p>
+<sc-if value="{{m.stat}}" hint-placeholder-val="{{ false }}"><p class="lbl" style="margin: 12px 0 0; color: #141414">{{m.stat}}</p></sc-if>
+<a class="cslink" href="{{m.page}}">View case study<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</article>
+</sc-for>
+</div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="contact" style="background: linear-gradient(100deg, #6698CC 0%, #B4B534 30%, #F2D88F 52%, #F08C21 74%, #E36888 100%); color: #FFFFFF">
+<div class="wrap footgrid">
+<div style="text-shadow: 0 1px 10px rgba(0,0,0,.22); justify-self: start">
+<p style="margin: 0; font-size: clamp(18px,1.6vw,22px); line-height: 1.2; letter-spacing: -0.02em; font-weight: 700">Have something people should line up for?</p>
+<a href="mailto:zoekiyomi@gmail.com" style="display: inline-flex; align-items: center; min-height: 32px; font-size: 16px; font-weight: 500">zoekiyomi@gmail.com</a>
+</div>
+<div class="footfig" aria-hidden="true"><img src="assets/72a58e7d3151ed88119f824d78da011f.png" alt=""><img class="wink" src="assets/fa04e562fe5bd6f025854d3db625f670.png" alt=""></div>
+<a class="ctabtn" style="justify-self: end" href="mailto:zoekiyomi@gmail.com?subject=Let%E2%80%99s%20build%20an%20activation">Let’s work together<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</footer>
+
+
+
+<!-- ===== PHOTO VIEWER ===== -->
+<sc-if value="{{lbOpen}}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="Photo viewer" style="position: fixed; inset: 0; z-index: 50; background: rgba(20,20,20,.9); display: flex; align-items: center; justify-content: center; padding: 72px 4vw 4vw; box-sizing: border-box">
+<button type="button" aria-label="Close photo viewer" onClick="{{closeLb}}" style="position: absolute; inset: 0; border: 0; background: transparent; cursor: zoom-out"></button>
+<img src="{{lbSrc}}" alt="{{lbAlt}}" style="position: relative; max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px; pointer-events: none">
+<button type="button" class="navbtn" aria-label="Close photo viewer" onClick="{{closeLb}}" style="position: absolute; top: 16px; right: 16px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+</sc-if>
+</div>
+<div hidden="" aria-hidden="true" style="display: none"><img src="assets/8c9db2a61f3717037777eb5c0f4ed42c.webp" data-asset="8c9db2a61f3717037777eb5c0f4ed42c" alt="" loading="lazy"><img src="assets/d80e007703ce9c8629df652ea45ebc2d.jpg" data-asset="d80e007703ce9c8629df652ea45ebc2d" alt="" loading="lazy"><img src="assets/1b17fec71538411ffea379f5d0a18193.jpg" data-asset="1b17fec71538411ffea379f5d0a18193" alt="" loading="lazy"><img src="assets/be1836d3e10b0082ecc8f2fc318d066f.jpg" data-asset="be1836d3e10b0082ecc8f2fc318d066f" alt="" loading="lazy"><img src="assets/57af7546708c0041080c66d23473c5a2.jpg" data-asset="57af7546708c0041080c66d23473c5a2" alt="" loading="lazy"><img src="assets/ab3a746e9cb3bcb68fb4d8776aebcff1.jpg" data-asset="ab3a746e9cb3bcb68fb4d8776aebcff1" alt="" loading="lazy"><img src="assets/4d644313d761de31d1cecb1d7f538b27.jpg" data-asset="4d644313d761de31d1cecb1d7f538b27" alt="" loading="lazy"><img src="assets/bfd16293c2b9a6c7538bd76a686b60b5.jpg" data-asset="bfd16293c2b9a6c7538bd76a686b60b5" alt="" loading="lazy"><img src="assets/8f438c685b8fa8f6f15bbb4023cc2546.jpg" data-asset="8f438c685b8fa8f6f15bbb4023cc2546" alt="" loading="lazy"><img src="assets/ad86d801ae7a3968f5117caf24b28c55.jpg" data-asset="ad86d801ae7a3968f5117caf24b28c55" alt="" loading="lazy"><img src="assets/1ae6e934915c171b733a0896e003399c.jpg" data-asset="1ae6e934915c171b733a0896e003399c" alt="" loading="lazy"><img src="assets/3128e4dec6ff72678215c3ed2bbcf268.jpg" data-asset="3128e4dec6ff72678215c3ed2bbcf268" alt="" loading="lazy"><img src="assets/110f9b06d55f7e8d3e98e782544ec6ef.jpg" data-asset="110f9b06d55f7e8d3e98e782544ec6ef" alt="" loading="lazy"><img src="assets/fb21df78a2c0668994b04448c8d566fc.jpg" data-asset="fb21df78a2c0668994b04448c8d566fc" alt="" loading="lazy"><img src="assets/f8b0c0d78c76b1f28a2ac643355f29a2.jpg" data-asset="f8b0c0d78c76b1f28a2ac643355f29a2" alt="" loading="lazy"><img src="assets/f7e67334efed9961b097cf3bfc6fca27.jpg" data-asset="f7e67334efed9961b097cf3bfc6fca27" alt="" loading="lazy"><img src="assets/eeb24fd1d74cf069c9797a00af909018.jpg" data-asset="eeb24fd1d74cf069c9797a00af909018" alt="" loading="lazy"><img src="assets/3657cb1c23976c262322027b8e317dc6.jpg" data-asset="3657cb1c23976c262322027b8e317dc6" alt="" loading="lazy"><img src="assets/26546d6d81848b8c7f0dae1158788aa7.png" data-asset="26546d6d81848b8c7f0dae1158788aa7" alt="" loading="lazy"><img src="assets/4d71d3bc2c455e1fa05b8239a9ce13db.jpg" data-asset="4d71d3bc2c455e1fa05b8239a9ce13db" alt="" loading="lazy"><img src="assets/2c2916bb88391f79241f7650843a578f.jpg" data-asset="2c2916bb88391f79241f7650843a578f" alt="" loading="lazy"><img src="assets/2e98ac6e390275e4c6d55966777b8499.jpg" data-asset="2e98ac6e390275e4c6d55966777b8499" alt="" loading="lazy"><img src="assets/37d536ecad92c44677e46ce384b10fe9.jpg" data-asset="37d536ecad92c44677e46ce384b10fe9" alt="" loading="lazy"><img src="assets/15ddd02006a973bdb4d9973e2e5a34c0.jpg" data-asset="15ddd02006a973bdb4d9973e2e5a34c0" alt="" loading="lazy"><img src="assets/e401b2c5246a9feb3499c9d4f26b6a9d.jpg" data-asset="e401b2c5246a9feb3499c9d4f26b6a9d" alt="" loading="lazy"><img src="assets/18c59c97e013d34d39705595579eaf2e.jpg" data-asset="18c59c97e013d34d39705595579eaf2e" alt="" loading="lazy"><img src="assets/664e66b330529c9692f8c43b0534ab69.jpg" data-asset="664e66b330529c9692f8c43b0534ab69" alt="" loading="lazy"><img src="assets/42ef080e26e9b1a9b076f0ce01d497f1.jpg" data-asset="42ef080e26e9b1a9b076f0ce01d497f1" alt="" loading="lazy"><img src="assets/4a03ada653f87526844bfaee1f68822d.png" data-asset="4a03ada653f87526844bfaee1f68822d" alt="" loading="lazy"><img src="assets/849f426d29e0396db764d2c3e1e9c013.jpg" data-asset="849f426d29e0396db764d2c3e1e9c013" alt="" loading="lazy"><img src="assets/77a4097e1345efa1c29f3b301ad0c61b.mp4" data-asset="77a4097e1345efa1c29f3b301ad0c61b" alt="" loading="lazy"><img src="assets/8d9706651b6890cbaee4c71ccfede075.jpg" data-asset="8d9706651b6890cbaee4c71ccfede075" alt="" loading="lazy"><img src="assets/47a98055988f0f5421f536c9e477d61b.jpg" data-asset="47a98055988f0f5421f536c9e477d61b" alt="" loading="lazy"><img src="assets/62ca518cf9804b83db2c3ff8616027be.jpg" data-asset="62ca518cf9804b83db2c3ff8616027be" alt="" loading="lazy"><img src="assets/0b3d5a4799b19be1a7ac9d1cff0443cb.jpg" data-asset="0b3d5a4799b19be1a7ac9d1cff0443cb" alt="" loading="lazy"><img src="assets/1e2da2cac2617a3311661d047f6e1228.jpg" data-asset="1e2da2cac2617a3311661d047f6e1228" alt="" loading="lazy"><img src="assets/c28ce3be0f8ac36e70757a4e8dffbfe1.jpg" data-asset="c28ce3be0f8ac36e70757a4e8dffbfe1" alt="" loading="lazy"><img src="assets/b7f755ba29531016c32aeaba33f729e7.jpg" data-asset="b7f755ba29531016c32aeaba33f729e7" alt="" loading="lazy"><img src="assets/458121c6a78eaca33623f1635919fdfe.jpg" data-asset="458121c6a78eaca33623f1635919fdfe" alt="" loading="lazy"><img src="assets/7b3d9f747d68fa332ba20bc2c54d0eab.jpg" data-asset="7b3d9f747d68fa332ba20bc2c54d0eab" alt="" loading="lazy"><img src="assets/3748f538addd0b3edef0b750b8f29030.jpg" data-asset="3748f538addd0b3edef0b750b8f29030" alt="" loading="lazy"><img src="assets/cbf356270a8be473152a13578d1e5ef5.jpg" data-asset="cbf356270a8be473152a13578d1e5ef5" alt="" loading="lazy"><img src="assets/5f52f193abb7b73569c2d74d638ea3f1.jpg" data-asset="5f52f193abb7b73569c2d74d638ea3f1" alt="" loading="lazy"><img src="assets/80fdea894ecce2649cd145858bdcb975.jpg" data-asset="80fdea894ecce2649cd145858bdcb975" alt="" loading="lazy"><img src="assets/b6a436964571dd0927677e18c9174a65.jpg" data-asset="b6a436964571dd0927677e18c9174a65" alt="" loading="lazy"><img src="assets/40c56763ba1aae456232785eac1e2007.jpg" data-asset="40c56763ba1aae456232785eac1e2007" alt="" loading="lazy"><img src="assets/5649667d604b6d739846a854115f4349.jpg" data-asset="5649667d604b6d739846a854115f4349" alt="" loading="lazy"><img src="assets/e5f4719af088732b19abb1d760933505.jpg" data-asset="e5f4719af088732b19abb1d760933505" alt="" loading="lazy"><img src="assets/487dd87e014c77ac2934a126ec33c96a.jpg" data-asset="487dd87e014c77ac2934a126ec33c96a" alt="" loading="lazy"><img src="assets/12bb1a20780d30009d31220317c34121.jpg" data-asset="12bb1a20780d30009d31220317c34121" alt="" loading="lazy"><img src="assets/ad8a6d897d5cf3b7e3881f9c7299e5c5.jpg" data-asset="ad8a6d897d5cf3b7e3881f9c7299e5c5" alt="" loading="lazy"><img src="assets/583f1872b9b71a23a9892660f61e6664.webp" data-asset="583f1872b9b71a23a9892660f61e6664" alt="" loading="lazy"><img src="assets/669ca7f34dde989c047cd27cc3ea413e.jpg" data-asset="669ca7f34dde989c047cd27cc3ea413e" alt="" loading="lazy"><img src="assets/95779f351c31ff40ec4724a149961d35.png" data-asset="95779f351c31ff40ec4724a149961d35" alt="" loading="lazy"><img src="assets/2b265031777e9fd61c7a5397eef6365b.jpg" data-asset="2b265031777e9fd61c7a5397eef6365b" alt="" loading="lazy"><img src="assets/bfc8f29678c83d8affa451ded9f1c76e.jpg" data-asset="bfc8f29678c83d8affa451ded9f1c76e" alt="" loading="lazy"><img src="assets/ddb55d38c61ca240c297969cde8c8f3f.webp" data-asset="ddb55d38c61ca240c297969cde8c8f3f" alt="" loading="lazy"><img src="assets/a923f4f4e5f9386b7576c3722ad2c9da.svg" data-asset="a923f4f4e5f9386b7576c3722ad2c9da" alt="" loading="lazy"><img src="assets/f90362ff23e6a8485a7c1ac1c4454fa7.jpg" data-asset="f90362ff23e6a8485a7c1ac1c4454fa7" alt="" loading="lazy"><img src="assets/ac0ed38c2811727c61e2a83fa435cb23.png" data-asset="ac0ed38c2811727c61e2a83fa435cb23" alt="" loading="lazy"><img src="assets/3e0207ae0dbfc130665cf311c659cb18.jpg" data-asset="3e0207ae0dbfc130665cf311c659cb18" alt="" loading="lazy"><img src="assets/ba9a394ebf158862c8f78e341fbec3b6.svg" data-asset="ba9a394ebf158862c8f78e341fbec3b6" alt="" loading="lazy"><img src="assets/1e85ff6a6ec2d8d4e25b5181370f1714.jpg" data-asset="1e85ff6a6ec2d8d4e25b5181370f1714" alt="" loading="lazy"><img src="assets/c4c2211744c55e055bac43f75a1d0be1.jpg" data-asset="c4c2211744c55e055bac43f75a1d0be1" alt="" loading="lazy"><img src="assets/d3c01c8121124cace02c23b8d514fee1.jpg" data-asset="d3c01c8121124cace02c23b8d514fee1" alt="" loading="lazy"><img src="assets/c87989ed0e8057b605b15ca0bcf4dc25.jpg" data-asset="c87989ed0e8057b605b15ca0bcf4dc25" alt="" loading="lazy"><img src="assets/baec2c320f42777f62e38627e582114b.jpg" data-asset="baec2c320f42777f62e38627e582114b" alt="" loading="lazy"><img src="assets/84a4eac104ecceaedf930495f57c2e4b.jpg" data-asset="84a4eac104ecceaedf930495f57c2e4b" alt="" loading="lazy"><img src="assets/d43523a91bf56573ad9608eb63a9af85.png" data-asset="d43523a91bf56573ad9608eb63a9af85" alt="" loading="lazy"><img src="assets/2af75cce7641a51406bd4f38d594f47f.jpg" data-asset="2af75cce7641a51406bd4f38d594f47f" alt="" loading="lazy"><img src="assets/5de59fb7b9fe0f53f53ccc10f0e41bd8.jpg" data-asset="5de59fb7b9fe0f53f53ccc10f0e41bd8" alt="" loading="lazy"><img src="assets/8668bd2d0464fd6d2f42756e629e1dad.jpg" data-asset="8668bd2d0464fd6d2f42756e629e1dad" alt="" loading="lazy"><img src="assets/558e466f2ac0758870d5100a50e4f496.jpg" data-asset="558e466f2ac0758870d5100a50e4f496" alt="" loading="lazy"><img src="assets/f002c374e8ab88ae7d9f985fc774d4f5.jpg" data-asset="f002c374e8ab88ae7d9f985fc774d4f5" alt="" loading="lazy"><img src="assets/8d0267d969b0da57b00a814ec84334d3.jpg" data-asset="8d0267d969b0da57b00a814ec84334d3" alt="" loading="lazy"><img src="assets/16aac183128cd66ccfb49a11f7672d30.jpg" data-asset="16aac183128cd66ccfb49a11f7672d30" alt="" loading="lazy"><img src="assets/7235fda00c61bd90f2f428ea15ededef.jpg" data-asset="7235fda00c61bd90f2f428ea15ededef" alt="" loading="lazy"><img src="assets/a29e819a0966cfee396ae3b76743ae77.jpg" data-asset="a29e819a0966cfee396ae3b76743ae77" alt="" loading="lazy"><img src="assets/03f4d00891bb79cf117502895df0a805.jpg" data-asset="03f4d00891bb79cf117502895df0a805" alt="" loading="lazy"><img src="assets/e04b0dea2e69eed0c64d45d7f5bc9670.jpg" data-asset="e04b0dea2e69eed0c64d45d7f5bc9670" alt="" loading="lazy"></div>
+</template>
+<script src="dc.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { idx: {}, cs: 0, lb: null, playing: false, view: 0 };
+    // Case study slides advance every 10 seconds (paused while the sizzle plays)
+    this.startTimer = () => { clearInterval(this.timer); this.timer = setInterval(() => { if (!this.state.playing) this.setState({ view: (this.state.view + 1) % 3 }); }, 10000); };
+    // Brand band: scrolls with the Web Animations API
+    this.marqRef = (el) => {
+      if (el && !this.marqAnim && el.animate) {
+        this.marqAnim = el.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { duration: 40000, iterations: Infinity });
+      }
+    };
+  }
+  componentDidMount() { this.startTimer(); }
+  componentWillUnmount() { if (this.marqAnim) this.marqAnim.cancel(); clearInterval(this.timer); }
+  renderVals() {
+    const R = (u) => { if (typeof u !== 'string' || u.indexOf('/_blob/') !== 0 || typeof document === 'undefined') return u; const el = document.querySelector('img[data-asset="' + u.slice(7) + '"]'); const v = el && el.getAttribute('src'); return v && v.indexOf('/_blob/') !== 0 ? v : u; };
+    const walk = (o) => { if (Array.isArray(o)) return o.map(walk); if (o && typeof o === 'object') { const r = {}; for (const k in o) r[k] = typeof o[k] === 'function' ? o[k] : walk(o[k]); return r; } return R(o); };
+    if (typeof document !== 'undefined' && !document.querySelector('img[data-asset]')) { this._assetTries = (this._assetTries || 0) + 1; if (this._assetTries < 40) setTimeout(() => this.setState({ assetTick: this._assetTries }), 100); }
+    const show = (src, alt) => () => this.setState({ lb: { src: R(src), alt } });
+    const ph = (label) => ({ src: '', alt: '', label });
+    const img = (id, alt, tag) => ({ src: id, alt, tag: tag || '', label: '', open: show(id, alt) });
+    // Sizzle video: upload the file and paste its /_blob/ URL here.
+    const SIZZLE = 'assets/77a4097e1345efa1c29f3b301ad0c61b.mp4';
+    // ---- Big case studies: same format for each ----
+    const cases = [
+      { tab: 'Case Study 01', bg: '#000000', title: 'Neutrogena',
+        gallery: [
+          { ...img('assets/b7f755ba29531016c32aeaba33f729e7.jpg', 'Students lined up at the Neutrogena sampling table under the oaks at UT Austin'), area: 'a', pos: '50% 50%' },
+          { ...img('assets/3748f538addd0b3edef0b750b8f29030.jpg', 'Three students posing in front of the sticker-covered red locker wall'), area: 'b', pos: '50% 45%' },
+          { ...img('assets/e5f4719af088732b19abb1d760933505.jpg', 'Two staff members inside the Neutrogena Airstream'), area: 'c', pos: '50% 45%' },
+          { ...img('assets/16aac183128cd66ccfb49a11f7672d30.jpg', 'Students opening their Neutrogena game-day bags on campus'), area: 'd', pos: '50% 45%' },
+          { ...img('assets/5649667d604b6d739846a854115f4349.jpg', 'Interior wall graphic with makeup-remover wipes on shelves'), area: 'e', pos: '50% 50%' }
+        ],
+        stats: [
+          { n: '4.8K', label: 'Giveaways', color: '#F08C21' },
+          { n: '3K+', label: 'Student interactions', color: '#E36888' },
+          { n: '3', label: 'Campuses: Miami, UT Austin & Arizona', color: '#6698CC' }
+        ],
+        made: [
+          { ...img('assets/2af75cce7641a51406bd4f38d594f47f.jpg', 'Airstream wrap reading Today’s Assignment: Show Up Confidently'), label: 'The Airstream', pos: '50% 50%' },
+          { ...img('assets/c28ce3be0f8ac36e70757a4e8dffbfe1.jpg', 'Red locker wall stocked with Neutrogena products and stickers'), label: 'The locker wall', pos: '50% 75%' },
+          { ...img('assets/12bb1a20780d30009d31220317c34121.jpg', 'Clear game-day fanny pack covered in Neutrogena stickers'), label: 'The swag kit', pos: '50% 50%' }
+        ],
+        ideaA: 'A campus Airstream that turned game day into today’s assignment: ', ideaEm: 'show up confidently', ideaB: '.',
+        hero: img('assets/eeb24fd1d74cf069c9797a00af909018.jpg', 'Neutrogena brand team in front of the Pack It. Wipe It. Patch It. Airstream'),
+        details: [
+          img('assets/2af75cce7641a51406bd4f38d594f47f.jpg', 'Airstream wrap reading Today’s Assignment: Show Up Confidently', 'Airstream design'),
+          img('assets/c28ce3be0f8ac36e70757a4e8dffbfe1.jpg', 'Red locker wall stocked with Neutrogena products and stickers', 'Locker design'),
+          img('assets/5649667d604b6d739846a854115f4349.jpg', 'Interior wall graphic with makeup-remover wipes on shelves', 'Airstream interior'),
+          img('assets/2b265031777e9fd61c7a5397eef6365b.jpg', 'Clear game-day bag with Game Day Ready stickers', 'Swag design')
+        ],
+        facts: [['Locations', 'Miami, UT Austin & Arizona'], ['Format', 'Campus Confidence Tour'], ['Reach', '3K+ students']], },
+      { tab: 'Case Study 02', bg: '#E36888', title: 'Trolli Gummi Pop',
+        ideaA: '[The big idea, in one sentence.]', ideaEm: '', ideaB: '',
+        hero: ph('Hero photo'), details: [ph('Detail 01'), ph('Detail 02'), ph('Detail 03'), ph('Detail 04')],
+        facts: [['Location', '[City]'], ['Format', '[Format]'], ['Reach', '[Headline number]']] },
+      { tab: 'Case Study 03', bg: '#F08C21', title: 'MCM',
+        ideaA: '[The big idea, in one sentence.]', ideaEm: '', ideaB: '',
+        hero: ph('Hero photo'), details: [ph('Detail 01'), ph('Detail 02'), ph('Detail 03'), ph('Detail 04')],
+        facts: [['Location', '[City]'], ['Format', '[Format]'], ['Reach', '[Headline number]']] }
+    ];
+    const cs = this.state.cs;
+    const cur = cases[cs];
+    const pad = (n) => String(n).padStart(2, '0');
+    const c = { ...cur, facts: cur.facts.map(([k, v]) => ({ k, v })), gallery: cur.gallery || [], stats: cur.stats || [], made: cur.made || [] };
+    const view = this.state.view;
+    const tabs = cases.map((x, i) => ({
+      label: pad(i + 1), on: i === cs, off: i !== cs,
+      pick: () => this.setState({ cs: i })
+    }));
+
+    // ---- Mini case studies: same format for each. Add 5 to 10 photo URLs per project in `photos`. ----
+    const C = {
+      sea:       { color: '#6698CC', ink: '#141414', tints: ['#D9E5F2', '#CCDCEE'] },
+      blush:     { color: '#E36888', ink: '#141414', tints: ['#F8D9E1', '#F4C8D4'] },
+      tangerine: { color: '#F08C21', ink: '#141414', tints: ['#FCE3C8', '#FAD6AE'] },
+      matcha:    { color: '#B4B534', ink: '#141414', tints: ['#ECECC8', '#E3E4B5'] },
+      butter:    { color: '#F2D88F', ink: '#141414', tints: ['#FBF3DD', '#F8EBC6'] }
+    };
+    const P = '[Format] · [Year]';
+    const L = '[One line: what you made and the moment it created.]';
+    const list = [
+      { id: 'secret', name: 'Secret Deodorant', c: 'sea', logo: 'assets/ddb55d38c61ca240c297969cde8c8f3f.webp',
+        meta: 'UC Berkeley pop-up · 2026', stat: '980 students · 73K+ social views',
+        line: [['Fresher Under Pressure, built as an office students wanted to hang out in. I designed the full set: the stress-ball water cooler, the jargon toss wall, the floral front desk and the whiteboard students filled in.', 0]],
+        photos: [
+          ['assets/1e2da2cac2617a3311661d047f6e1228.jpg', 'Four students holding Secret totes in front of the set', '50% 60%'],
+          ['assets/458121c6a78eaca33623f1635919fdfe.jpg', 'Student laughing on the retro phone at the Secret front desk', '50% 75%'],
+          ['assets/8d9706651b6890cbaee4c71ccfede075.jpg', 'Students writing on the How Do You Stay Fresher Under Pressure whiteboard', '50% 60%'],
+          ['assets/8d0267d969b0da57b00a814ec84334d3.jpg', 'Stressing Out About Corporate Life wall with a stress-ball water cooler and toss baskets', '50% 60%'],
+          ['assets/84a4eac104ecceaedf930495f57c2e4b.jpg', 'Students with Secret totes at the hyaluronic acid wall', '50% 60%'],
+          ['assets/4d644313d761de31d1cecb1d7f538b27.jpg', 'Full Secret Fresher Under Pressure set', '50% 10%'],
+          ['assets/558e466f2ac0758870d5100a50e4f496.jpg', 'Student interviewed on camera in front of the Fresher Under Pressure backdrop', '50% 50%'],
+          ['assets/15ddd02006a973bdb4d9973e2e5a34c0.jpg', 'Hand lifting a canvas Secret tote off the counter', '50% 50%']
+        ] },
+      { id: 'innisfree', name: 'Innisfree', c: 'matcha', logo: 'assets/95779f351c31ff40ec4724a149961d35.png',
+        meta: 'Campus sampling tour · 2024', stat: '9.9K students reached · 5.5K samples',
+        line: [['One ', 0], ['fabricated build', 1], [', four campuses. I designed the set that carried Innisfree from ', 0], ['UC Irvine to UC Riverside', 1], ['.', 0]],
+        photos: [
+          ['assets/42ef080e26e9b1a9b076f0ce01d497f1.jpg', 'Student posing with the giant Innisfree eye serum prop', '50% 35%', 'assets/110f9b06d55f7e8d3e98e782544ec6ef.jpg'],
+          ['assets/4d71d3bc2c455e1fa05b8239a9ce13db.jpg', 'Two students laughing with the giant Innisfree eye serum prop', '50% 40%'],
+          ['assets/baec2c320f42777f62e38627e582114b.jpg', 'Full Innisfree x Sephora build with Sephora cube, mirror, prize wheel and giant products', '50% 90%'],
+          ['assets/bfc8f29678c83d8affa451ded9f1c76e.jpg', 'Student posing in the You’re Glowing mirror', '50% 50%'],
+          ['assets/18c59c97e013d34d39705595579eaf2e.jpg', 'Oversized Green Tea Seed cream jar and eye serum props on branded cubes', '50% 90%'],
+          ['assets/fb21df78a2c0668994b04448c8d566fc.jpg', 'Student smiling beside the Innisfree prize wheel build', '50% 70%'],
+          ['assets/f90362ff23e6a8485a7c1ac1c4454fa7.jpg', 'Close-up of the Innisfree prize wheel', '50% 50%']
+        ] },
+      { id: 'disney', name: 'Disney+', c: 'sea', logo: 'assets/ba9a394ebf158862c8f78e341fbec3b6.svg',
+        meta: 'Spring break pop-up · 2025',
+        stat: '1.1K+ booth interactions',
+        line: [['The only ', 0], ['full-scale build', 1], [' on campus at UCLA & USC. I designed the look & feel, fabrication, swag and a ', 0], ['popsicle cart', 1], [' students lined up for.', 0]],
+        photos: [
+          ['assets/47a98055988f0f5421f536c9e477d61b.jpg', 'Student placing a show sticker on the Where Are You Streaming map', '50% 50%'],
+          ['assets/7235fda00c61bd90f2f428ea15ededef.jpg', 'Disney+ and Hulu popsicle cart under a blue balloon garland', '50% 55%', 'assets/ad8a6d897d5cf3b7e3881f9c7299e5c5.jpg'],
+          ['assets/f8b0c0d78c76b1f28a2ac643355f29a2.jpg', 'Students at the Pick Your Mystery Prize storefront wall', '50% 45%'],
+          ['assets/0b3d5a4799b19be1a7ac9d1cff0443cb.jpg', 'Disney+ and Hulu map wall and mystery prize storefront on campus', '50% 40%'],
+          ['assets/40c56763ba1aae456232785eac1e2007.jpg', 'Where Are You Streaming map wall beside the mystery prize storefront', '50% 50%']
+        ] },
+      { id: 'wingstop', name: 'Wingstop', c: 'butter', logo: 'assets/583f1872b9b71a23a9892660f61e6664.webp',
+        meta: 'Miami pool party · 2026', stat: '664K social impressions',
+        line: [['A poolside launch for Citrus Mojo. I designed the orange-slice photo wall, branded daybeds, gift bag wall and custom swag.', 0]],
+        photos: [
+          ['assets/664e66b330529c9692f8c43b0534ab69.jpg', 'Guest posing at the giant orange-slice photo wall', '50% 55%'],
+          ['assets/7b3d9f747d68fa332ba20bc2c54d0eab.jpg', 'Guest on a striped Citrus Mojo daybed', '50% 40%', 'assets/80fdea894ecce2649cd145858bdcb975.jpg'],
+          ['assets/f7e67334efed9961b097cf3bfc6fca27.jpg', 'Citrus Mojo gift bag wall beside an arched mirror', '50% 20%'],
+          ['assets/2e98ac6e390275e4c6d55966777b8499.jpg', 'Guest posing on a Citrus Mojo daybed by the pool', '50% 30%', 'assets/62ca518cf9804b83db2c3ff8616027be.jpg'],
+          ['assets/c4c2211744c55e055bac43f75a1d0be1.jpg', 'Guest holding a Wingstop Is Here marquee sign', '50% 5%']
+        ] },
+      { id: 'betsey', name: 'Betsey Johnson', c: 'blush', logo: 'assets/4a03ada653f87526844bfaee1f68822d.png',
+        meta: 'Sorority drop + in-store · 2025', stat: '500+ sorority members · 190K+ social impressions',
+        line: [['From a ', 0], ['game-day merch drop', 1], [' for 10 sorority houses to the ', 0], ['in-store candy cart build', 1], [' at Dillard’s, I designed how Betsey showed up on game day.', 0]],
+        photos: [
+          ['assets/669ca7f34dde989c047cd27cc3ea413e.jpg', 'Three guests beside the purple Betsey Johnson candy cart and balloon garland', '50% 70%'],
+          ['assets/8668bd2d0464fd6d2f42756e629e1dad.jpg', 'Sorority sisters in pink jerseys opening Betsey rhinestone football coolers', '50% 40%'],
+          ['assets/1e85ff6a6ec2d8d4e25b5181370f1714.jpg', 'Sorority members unboxing Betsey Johnson game-day kits', '50% 35%'],
+          ['assets/d3c01c8121124cace02c23b8d514fee1.jpg', 'Green Betsey sneakers on a turf display beside gold balloons', '50% 72%'],
+          ['assets/849f426d29e0396db764d2c3e1e9c013.jpg', 'Betsey kit detail: foam fingers, clear bags, jerseys and rhinestone coolers', '50% 50%'],
+          ['assets/a29e819a0966cfee396ae3b76743ae77.jpg', 'In-store Betsey sneaker display table under a balloon arch', '50% 60%']
+        ] },
+      { id: 'trolli', name: 'Trolli Gummi Pop', c: 'blush', logo: 'assets/8c9db2a61f3717037777eb5c0f4ed42c.webp',
+        meta: 'Back to School Tour · 3 campuses · 2025', stat: '7.8K student interactions · 6.7K Gummi Pops sampled',
+        line: [['A hot pink booth for Trolli’s Gummi Pop at Berkeley, UT Austin and Arizona. I designed the umbrella and balloon build, prize wheel and swag students lined up for.', 0]],
+        photos: [
+          ['assets/d80e007703ce9c8629df652ea45ebc2d.jpg', 'Two UC Berkeley students in pink Trolli bucket hats holding Gummi Pops', '50% 35%'],
+          ['assets/1b17fec71538411ffea379f5d0a18193.jpg', 'Students lining up at the Trolli booth and prize wheel at UT Austin', '50% 45%'],
+          ['assets/be1836d3e10b0082ecc8f2fc318d066f.jpg', 'Two University of Arizona students holding Gummi Pops on the field', '50% 40%'],
+          ['assets/57af7546708c0041080c66d23473c5a2.jpg', 'Student spinning the Trolli prize wheel at the pink booth', '50% 50%'],
+          ['assets/ab3a746e9cb3bcb68fb4d8776aebcff1.jpg', 'Group of Berkeley students in pink Trolli bucket hats', '50% 40%']
+        ] },
+      { id: 'mcm', name: 'MCM', c: 'tangerine', logo: 'assets/26546d6d81848b8c7f0dae1158788aa7.png',
+        meta: 'Career panel + in-store · 2025',
+        line: [['I designed the ', 0], ['look & feel', 1], [' of MCM x Intern Queen’s ', 0], ['From Campus to Career', 1], [' night at NorthPark, from panel signage to the scent bar.', 0]],
+        photos: [
+          ['assets/cbf356270a8be473152a13578d1e5ef5.jpg', 'Students laughing as they open their MCM gift bags', '35% 50%'],
+          ['assets/3657cb1c23976c262322027b8e317dc6.jpg', 'MCM scent bar styled with florals, fragrance and leather goods', '50% 50%'],
+          ['assets/e04b0dea2e69eed0c64d45d7f5bc9670.jpg', 'MCM gift bag on a white and gold chair', '50% 50%'],
+          ['assets/3128e4dec6ff72678215c3ed2bbcf268.jpg', 'Panel speakers on stage in front of the MCM backdrop', '45% 50%'],
+          ['assets/03f4d00891bb79cf117502895df0a805.jpg', 'From Campus to Career panel poster for MCM x Intern Queen', '50% 50%'],
+          ['assets/8f438c685b8fa8f6f15bbb4023cc2546.jpg', 'Sign up for the raffle sign beside MCM bag cookies', '50% 50%']
+        ] },
+      { id: 'doordash', name: 'DoorDash', c: 'tangerine', logo: 'assets/d43523a91bf56573ad9608eb63a9af85.png',
+        meta: 'Dasher appreciation events · 2025',
+        line: [['Thank-you days for Dashers in Toronto and Montreal. I designed the stamp passport, bilingual signage, Plinko board and a striped ice cream cart.', 0]],
+        photos: [
+          ['assets/e401b2c5246a9feb3499c9d4f26b6a9d.jpg', 'Dasher picking up ice cream at the striped DoorDash cart', '50% 55%'],
+          ['assets/bfd16293c2b9a6c7538bd76a686b60b5.jpg', 'Dasher smiling with ice cream beside the sailboat flavour menu', '50% 30%'],
+          ['assets/ad86d801ae7a3968f5117caf24b28c55.jpg', 'DoorDash appreciation room with balloon columns and branded backdrop', '50% 50%'],
+          ['assets/5de59fb7b9fe0f53f53ccc10f0e41bd8.jpg', 'Stamping a Dasher appreciation passport at check-in', '50% 50%'],
+          ['assets/b6a436964571dd0927677e18c9174a65.jpg', 'Dasher playing the DoorDash Plinko board', '50% 50%'],
+          ['assets/1ae6e934915c171b733a0896e003399c.jpg', 'Bilingual wayfinding sign and DoorDash barricade outside the event', '50% 70%'],
+          ['assets/2c2916bb88391f79241f7650843a578f.jpg', 'Event team in DoorDash shirts in front of the step-and-repeat', '50% 50%'],
+          ['assets/37d536ecad92c44677e46ce384b10fe9.jpg', 'Check-in team at the DoorDash table with passports', '55% 50%']
+        ] }
+    ];
+    const idx = this.state.idx;
+    const minis = list.map((p) => {
+      const col = C[p.c];
+      const n = (p.photos && p.photos.length) || p.n;
+      const i = idx[p.id] || 0;
+      const go = (d) => () => this.setState({ idx: { ...this.state.idx, [p.id]: ((this.state.idx[p.id] || 0) + d + n) % n } });
+      const slides = Array.from({ length: n }, (_, k) => { const ph = (p.photos || [])[k]; const full = ph ? ph[0] : ''; const src = ph && ph[3] ? ph[3] : full; const alt = ph ? ph[1] : p.name + ' activation, photo ' + (k + 1); return { src, alt, pos: ph && !ph[3] ? ph[2] : '50% 50%', open: show(full, alt), label: src ? '' : 'Photo ' + pad(k + 1), bg: col.tints[k % 2] }; });
+      return {
+        anchor: 'cs-' + p.id, page: p.id + '.html', name: p.name, logo: p.logo || '', noLogo: !p.logo, logoH: ({ disney: '64px', innisfree: '28px', betsey: '36px', mcm: '62px', wingstop: '54px', doordash: '26px', secret: '46px', trolli: '58px' })[p.id] || '40px', meta: p.meta || P, stat: p.stat || '',
+        lineParts: (Array.isArray(p.line) ? p.line : [[p.line || L, 0]]).map(([t]) => ({ t, em: false, plain: true })),
+        color: col.color, ink: col.ink, tint: col.tints[0], slides,
+        shift: 'translateX(-' + (i * 100) + '%)',
+        counter: pad(i + 1) + ' / ' + pad(n),
+        prev: go(-1), next: go(1),
+        prevLabel: 'Previous ' + p.name + ' photo', nextLabel: 'Next ' + p.name + ' photo'
+      };
+    });
+    // Brand band: add each logo file (white or single-colour) as logo: '/_blob/…'. Names show until a logo is added.
+    const brands = [
+      { name: 'Neutrogena', logo: 'assets/a923f4f4e5f9386b7576c3722ad2c9da.svg', h: '28px' },
+      { name: 'Intern Queen', logo: 'assets/ac0ed38c2811727c61e2a83fa435cb23.png', h: '38px' }, { name: 'MCM', logo: 'assets/26546d6d81848b8c7f0dae1158788aa7.png', h: '40px' }, { name: 'Disney+', logo: 'assets/ba9a394ebf158862c8f78e341fbec3b6.svg', h: '42px' }, { name: 'Innisfree', logo: 'assets/95779f351c31ff40ec4724a149961d35.png', h: '22px' },
+      { name: 'Betsey Johnson', logo: 'assets/4a03ada653f87526844bfaee1f68822d.png', h: '30px' }, { name: 'DoorDash', logo: 'assets/d43523a91bf56573ad9608eb63a9af85.png', h: '24px' }, { name: 'Wingstop', logo: 'assets/583f1872b9b71a23a9892660f61e6664.webp', h: '40px' }, { name: 'Secret', logo: 'assets/ddb55d38c61ca240c297969cde8c8f3f.webp', h: '36px' }, { name: 'Trolli', logo: 'assets/8c9db2a61f3717037777eb5c0f4ed42c.webp', h: '44px' }
+    ].map((b) => ({ name: b.name, alt: b.name, logo: b.logo || '', noLogo: !b.logo, h: b.h || '30px', filter: 'none' }));
+    const dots = ['Show overview', 'Show photos', 'Show details and sizzle'].map((label, i) => ({ label, pressed: i === view ? 'true' : 'false', color: i === view ? '#FFFFFF' : 'rgba(255,255,255,.35)', pick: () => { this.setState({ view: i }); this.startTimer(); } }));
+    const H = [
+      ['assets/f002c374e8ab88ae7d9f985fc774d4f5.jpg', 'Student holding two Neutrogena game-day kits inside the Airstream', '50% 40%', 'Neutrogena', 'assets/a923f4f4e5f9386b7576c3722ad2c9da.svg', '30px', 'none', 'a'],
+      ['assets/487dd87e014c77ac2934a126ec33c96a.jpg', 'Kappa Delta members with XOX Betsey foam fingers and coolers', '50% 60%', 'Betsey Johnson', 'assets/4a03ada653f87526844bfaee1f68822d.png', '30px', 'brightness(0) invert(1) drop-shadow(0 1px 6px rgba(0,0,0,.45))', 'b'],
+      ['assets/3e0207ae0dbfc130665cf311c659cb18.jpg', 'Student smiling with her Disney+ mystery prize in front of the installations', '50% 50%', 'Disney+', 'assets/ba9a394ebf158862c8f78e341fbec3b6.svg', '40px', 'brightness(0) invert(1) drop-shadow(0 1px 6px rgba(0,0,0,.45))', 'c'],
+      ['assets/c87989ed0e8057b605b15ca0bcf4dc25.jpg', 'Two guests posing at the giant orange-slice photo wall', '50% 50%', 'Wingstop', 'assets/583f1872b9b71a23a9892660f61e6664.webp', '36px', 'brightness(0) invert(1) drop-shadow(0 1px 6px rgba(0,0,0,.45))', 'd']
+    ];
+    const heroes = H.map(([id, alt, pos, brand, lg, lh, filter, area]) => ({ area, src: id, alt, pos, brand, logo: lg, lh, filter, label: 'View ' + brand + ' photo larger', open: show(id, alt) }));
+    const lb = this.state.lb;
+    return walk({
+      navItems: [{ label: 'Neutrogena', href: 'neutrogena.html', tag: 'Featured' }].concat(list.map((p) => ({ label: p.name, href: p.id + '.html', tag: '' }))),
+      accent: this.props.accent ?? '#E36888', c, tabs, minis, brands, dots, heroes, marqRef: this.marqRef,
+      op0: view === 0 ? 1 : 0, vis0: view === 0 ? 'visible' : 'hidden', hide0: view === 0 ? 'false' : 'true',
+      op1: view === 1 ? 1 : 0, vis1: view === 1 ? 'visible' : 'hidden', hide1: view === 1 ? 'false' : 'true',
+      op2: view === 2 ? 1 : 0, vis2: view === 2 ? 'visible' : 'hidden', hide2: view === 2 ? 'false' : 'true',
+      openTeam: show('assets/eeb24fd1d74cf069c9797a00af909018.jpg', 'Neutrogena brand team in front of the Pack It. Wipe It. Patch It. Airstream'),
+      sizzle: SIZZLE, showVideo: this.state.playing && !!SIZZLE, showPoster: !(this.state.playing && SIZZLE),
+      playLabel: this.state.playing && !SIZZLE ? 'Sizzle coming soon' : 'Watch the sizzle',
+      play: () => this.setState({ playing: true, view: 2 }),
+      openDisney: show('assets/5f52f193abb7b73569c2d74d638ea3f1.jpg', 'Student smiling with her Disney+ mystery prize and a popsicle'),
+      openIntro: show('assets/f002c374e8ab88ae7d9f985fc774d4f5.jpg', 'Student holding two Neutrogena game-day kits inside the Airstream'),
+      lbOpen: !!lb, lbSrc: lb ? lb.src : '', lbAlt: lb ? lb.alt : '',
+      closeLb: () => this.setState({ lb: null })
+    });
+  }
+}
+DC.mount(Component);
+</script>
+</body>
+</html>
